@@ -10,7 +10,10 @@
 
 ## 查看报告
 
-直接打开 [index.html](./index.html) 即可查看完整的自包含 HTML 报告。
+- **[在线阅读完整报告（GitHub Pages）](https://wangtianzui.github.io/ascend-310p-llm-vision-report/)**：网页方式打开，保留原有样式、表格和图片。
+- [查看 HTML 源文件](./index.html)：完整的自包含 HTML 文件。
+
+报告包含 10 张测试截图，均已内嵌在 `index.html` 中，不依赖外部图片文件；通过 GitHub Pages 打开时会正常显示。
 
 ## 时间与环境
 
